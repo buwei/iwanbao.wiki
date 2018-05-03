@@ -1,2 +1,1 @@
-Welcome to the iwanbao wiki!
-testtest
+测试
